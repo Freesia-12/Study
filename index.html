@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>방송 정보</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="avatar" id="avatar" aria-hidden="true"></div>
+    <h1 id="name"></h1>
+    <p class="tagline" id="tagline"></p>
+    <div class="actions">
+      <a class="btn chzzk" id="chzzk-btn" target="_blank" rel="noopener">
+        <span class="dot"></span>치지직 방송 보러가기
+      </a>
+      <a class="btn youtube" id="youtube-btn" target="_blank" rel="noopener">
+        ▶ 유튜브 채널
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section id="notice-section" hidden>
+      <div class="notice" id="notice"></div>
+    </section>
+
+    <section>
+      <h2>채널</h2>
+      <div class="cards">
+        <a class="card chzzk" id="chzzk-card" target="_blank" rel="noopener">
+          <span class="label">LIVE · 치지직</span>
+          <strong id="chzzk-name"></strong>
+          <span class="meta" id="chzzk-meta"></span>
+          <span class="go">방송국 바로가기 →</span>
+        </a>
+        <a class="card youtube" id="youtube-card" target="_blank" rel="noopener">
+          <span class="label">VIDEO · 유튜브</span>
+          <strong id="youtube-name"></strong>
+          <span class="meta" id="youtube-meta"></span>
+          <span class="go">채널 바로가기 →</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="schedule-section" hidden>
+      <h2>방송 일정</h2>
+      <ul class="schedule" id="schedule"></ul>
+    </section>
+
+    <section>
+      <h2>최신 영상</h2>
+      <div id="videos" hidden>
+      <div class="player">
+        <iframe id="player" title="최신 유튜브 영상" loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen></iframe>
+      </div>
+      <p class="hint">플레이어 오른쪽 위 목록 버튼으로 다른 영상을 고를 수 있어요.</p>
+      </div>
+      <p class="empty" id="no-videos" hidden>아직 올라온 영상이 없어요. 첫 영상이 올라오면 여기에 표시됩니다.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span id="footer-name"></span> · 팬/채널 안내 페이지
+  </footer>
+
+  <script src="site-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
