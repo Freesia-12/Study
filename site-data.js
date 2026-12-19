@@ -10,8 +10,8 @@ window.SITE = {
   },
 
   youtube: {
-    name: "TheFreesia",
-    handle: "@TheFreesia-o5o",
+    name: "PriZia",
+    handle: "@PriZia_12",
     channelId: "UC1LOXTXq9aKW-CPNXJLVYkw",
     url: "https://www.youtube.com/channel/UC1LOXTXq9aKW-CPNXJLVYkw",
     subscribers: "",
