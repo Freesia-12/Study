@@ -6,6 +6,7 @@
   --muted: #9aa0ac;
   --chzzk: #00ffa3;
   --youtube: #ff3b3b;
+  --discord: #5865f2;
 }
 
 * { box-sizing: border-box; }
@@ -45,7 +46,6 @@ a { color: inherit; text-decoration: none; }
 .avatar img { width: 100%; height: 100%; object-fit: cover; }
 
 h1 { margin: 0; font-size: clamp(28px, 6vw, 44px); letter-spacing: -0.02em; }
-.tagline { margin: 10px auto 0; max-width: 560px; color: var(--muted); white-space: pre-line; }
 
 .actions { margin-top: 28px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
@@ -61,6 +61,7 @@ h1 { margin: 0; font-size: clamp(28px, 6vw, 44px); letter-spacing: -0.02em; }
 .btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
 .btn.chzzk { background: var(--chzzk); color: #04140e; }
 .btn.youtube { background: var(--youtube); color: #fff; }
+.btn.discord { background: var(--discord); color: #fff; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: #04140e; }
 
 main { max-width: 880px; margin: 0 auto; padding: 0 20px 40px; }
@@ -91,12 +92,13 @@ h2 { font-size: 20px; margin: 0 0 16px; }
 .card:hover { transform: translateY(-3px); }
 .card.chzzk:hover { border-color: var(--chzzk); }
 .card.youtube:hover { border-color: var(--youtube); }
+.card.discord:hover { border-color: var(--discord); }
 .card .label { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; }
 .card.chzzk .label { color: var(--chzzk); }
 .card.youtube .label { color: var(--youtube); }
+.card.discord .label { color: #8e98ff; }
 .card strong { font-size: 22px; }
 .card .meta { color: var(--muted); }
-.card .go { margin-top: 14px; font-weight: 600; }
 
 .schedule { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .schedule li {
@@ -129,11 +131,3 @@ h2 { font-size: 20px; margin: 0 0 16px; }
   border-radius: 16px;
 }
 .hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
-
-footer {
-  padding: 28px 20px 40px;
-  text-align: center;
-  font-size: 14px;
-  color: var(--muted);
-  border-top: 1px solid var(--border);
-}

@@ -4,10 +4,6 @@
 
   document.title = s.name + " · 방송 정보";
   $("name").textContent = s.name;
-  $("footer-name").textContent = s.name;
-
-  if (s.tagline) $("tagline").textContent = s.tagline;
-  else $("tagline").hidden = true;
 
   var avatar = $("avatar");
   if (s.avatar) {
@@ -22,6 +18,8 @@
 
   $("chzzk-btn").href = $("chzzk-card").href = s.chzzk.url;
   $("youtube-btn").href = $("youtube-card").href = s.youtube.url;
+  $("discord-btn").href = $("discord-card").href = s.discord.url;
+  $("discord-name").textContent = s.discord.name;
   $("chzzk-name").textContent = s.chzzk.name;
   $("youtube-name").textContent = s.youtube.name;
   $("chzzk-meta").textContent = s.chzzk.followers ? "팔로워 " + s.chzzk.followers : "치지직 생방송";

@@ -1,7 +1,6 @@
 // 사이트에 표시되는 정보는 이 파일만 고치면 됩니다.
 window.SITE = {
   name: "프리지아 PriZiA",
-  tagline: "치지직에서 방송하고, 유튜브에 영상을 올립니다.",
   avatar: "avatar.jpg",
 
   chzzk: {
@@ -18,6 +17,11 @@ window.SITE = {
     subscribers: "",
     // 첫 영상을 올린 뒤 true로 바꾸면 최신 영상 플레이어가 나타납니다.
     hasVideos: false,
+  },
+
+  discord: {
+    name: "디스코드 서버",
+    url: "https://discord.gg/UeWerw8qaP",
   },
 
   // 방송 일정. 비워 두면 일정 섹션이 숨겨집니다.
