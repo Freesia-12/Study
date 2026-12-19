@@ -2,7 +2,7 @@
 window.SITE = {
   name: "프리지아 PriZiA",
   tagline: "치지직에서 방송하고, 유튜브에 영상을 올립니다.",
-  avatar: "https://nng-phinf.pstatic.net/MjAyNjA1MTdfMTk0/MDAxNzc5MDAzMzM0NzA5.e1A3GEg51IDUDjZ1QTSNyoqpZB3SMQfrp14peW3oHKIg.zOD6gixGdFdSaQkzPYlP8YyDqle8fUDwsXOmr5ePXGAg.JPEG/image.jpg",
+  avatar: "avatar.jpg",
 
   chzzk: {
     name: "프리지아PriZiA",
