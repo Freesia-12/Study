@@ -49,9 +49,9 @@
     $("schedule-section").hidden = false;
   }
 
-  // 채널 ID의 "UC"를 "UU"로 바꾸면 그 채널의 전체 업로드 재생목록이 됩니다.
+  // 채널 ID의 "UC"를 "UULF"로 바꾸면 쇼츠와 라이브를 뺀 일반 영상 재생목록이 됩니다.
   if (s.youtube.hasVideos) {
-    var uploads = "UU" + s.youtube.channelId.slice(2);
+    var uploads = "UULF" + s.youtube.channelId.slice(2);
     $("player").src = "https://www.youtube.com/embed/videoseries?list=" + uploads;
     $("videos").hidden = false;
   } else {
