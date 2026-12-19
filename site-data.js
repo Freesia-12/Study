@@ -16,7 +16,7 @@ window.SITE = {
     url: "https://www.youtube.com/channel/UC1LOXTXq9aKW-CPNXJLVYkw",
     subscribers: "",
     // 첫 영상을 올린 뒤 true로 바꾸면 최신 영상 플레이어가 나타납니다.
-    hasVideos: false,
+    hasVideos: true,
   },
 
   discord: {
