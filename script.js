@@ -16,9 +16,9 @@
     avatar.textContent = s.name.charAt(0);
   }
 
-  $("chzzk-btn").href = $("chzzk-card").href = s.chzzk.url;
-  $("youtube-btn").href = $("youtube-card").href = s.youtube.url;
-  $("discord-btn").href = $("discord-card").href = s.discord.url;
+  $("chzzk-card").href = s.chzzk.url;
+  $("youtube-card").href = s.youtube.url;
+  $("discord-card").href = s.discord.url;
   $("discord-name").textContent = s.discord.name;
   $("chzzk-name").textContent = s.chzzk.name;
   $("youtube-name").textContent = s.youtube.name;

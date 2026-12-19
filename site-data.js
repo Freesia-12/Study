@@ -20,7 +20,7 @@ window.SITE = {
   },
 
   discord: {
-    name: "디스코드 서버",
+    name: "디스코드",
     url: "https://discord.gg/UeWerw8qaP",
   },
 
