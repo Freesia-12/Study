@@ -24,6 +24,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # 브라우저가 예전 파일을 캐시에서 꺼내 쓰지 않도록 파일 주소에 커밋 번호를 붙입니다.
+      - name: Stamp asset versions
+        run: sed -i "s/?v=dev/?v=${GITHUB_SHA::8}/g" index.html site-data.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .

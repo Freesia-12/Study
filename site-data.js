@@ -1,7 +1,7 @@
 // 사이트에 표시되는 정보는 이 파일만 고치면 됩니다.
 window.SITE = {
   name: "프리지아 PriZiA",
-  avatar: "avatar.jpg",
+  avatar: "avatar.jpg?v=dev",
 
   chzzk: {
     name: "프리지아PriZiA",
